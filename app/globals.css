@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/*  CereBro design tokens — single dark theme, phosphor + oxide duotone */
+/*  See DESIGN.md for the full rationale. Every value here is a choice. */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* Surfaces — never pure black; a hair of green in the chassis */
+  --color-chassis: #0e1311; /* deepest field / page */
+  --color-chassis-2: #111714; /* faint panel zone */
+  --color-plate: #161d1a; /* raised plates */
+  --color-plate-2: #1b2421; /* hovered/active plate */
+  --color-well: #0a0e0c; /* recessed input wells */
+
+  /* Ink — paper-warm, never #fff */
+  --color-paper: #e8e4d9;
+  --color-paper-dim: #8a938c;
+  --color-paper-faint: #59615b;
+
+  /* Phosphor — muted CRT green, PRIMARY accent (used sparingly) */
+  --color-phosphor: #7fe0a8;
+  --color-phosphor-deep: #5fbf87;
+  --color-phosphor-glow: #7fe0a833;
+
+  /* Oxide — warm rust for negatives, NOT alarm red */
+  --color-oxide: #d98e5a;
+  --color-oxide-deep: #c0563c;
+
+  /* Brass — metallic hairline trim, very sparse */
+  --color-brass: #9a7b4f;
+
+  /* Seams — bevel highlight / engraved shadow */
+  --color-seam-light: #ffffff0d;
+  --color-seam-dark: #00000088;
+
+  /* Typefaces (sources set on <html> by next/font) */
+  --font-display: var(--ff-display); /* Fraunces — editorial serif */
+  --font-body: var(--ff-body); /* Hanken Grotesk */
+  --font-sans: var(--ff-body);
+  --font-mono: var(--ff-mono); /* Departure Mono — pixel terminal */
+
+  /* Radii — squary. Nothing rounder than a panel screw hole. */
+  --radius-sm: 1px;
+  --radius: 2px;
+  --radius-md: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Base                                                               */
+/* ------------------------------------------------------------------ */
+html {
+  background: var(--color-chassis);
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-chassis);
+  color: var(--color-paper);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-phosphor);
+  color: var(--color-chassis);
+}
+
+/* Etched, terminal-style labels reused across the app */
+.label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-paper-dim);
+}
+
+.numerals {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Skeuomorphic surface helpers                                       */
+/*  Plates sit proud of the chassis; wells sink into it.               */
+/* ------------------------------------------------------------------ */
+.plate {
+  background: linear-gradient(180deg, var(--color-plate-2), var(--color-plate));
+  border: 1px solid #000;
+  border-radius: var(--radius);
+  box-shadow:
+    inset 0 1px 0 0 var(--color-seam-light),
+    0 1px 0 0 var(--color-seam-dark),
+    0 6px 18px -10px #000c;
+}
+
+.well {
+  background: var(--color-well);
+  border: 1px solid #000;
+  border-radius: var(--radius);
+  box-shadow:
+    inset 0 2px 6px 0 #000c,
+    inset 0 -1px 0 0 var(--color-seam-light);
+}
+
+/* Engraved panel seam — a hairline joint between regions */
+.seam {
+  height: 0;
+  border: none;
+  border-top: 1px solid #000;
+  box-shadow: 0 1px 0 0 var(--color-seam-light);
+}
+
+/* Unadded filter tag — dashed + faint diagonal hatch, reads as "not yet on". */
+.chip-suggest {
+  border: 1px dashed var(--color-paper-faint);
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 5px,
+    #ffffff07 5px,
+    #ffffff07 6px
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/*  Chassis texture — film grain + vignette for CRT tactility          */
+/*  Fixed, non-interactive, behind everything.                         */
+/* ------------------------------------------------------------------ */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.vignette::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 32%, transparent 55%, #000a 100%);
+}
+
+/* A phosphor pulse sweeping along an active pipeline trace */
+@keyframes pulseTrace {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(400%);
+  }
+}
+
+/* Slow disclosure of the console drawer on the landing page */
+@keyframes consoleRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: consoleRise 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

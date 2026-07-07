@@ -1,0 +1,90 @@
+{
+  "target": "Claude Opus 4.8",
+  "startedAt": "2026-06-24T14:39:46.679Z",
+  "finishedAt": "2026-06-24T14:41:54.589Z",
+  "provider": "gemini",
+  "modelFallbacks": [
+    "gemini-3.5-flash hit rate limit/overload — switched to gemini-2.5-flash"
+  ],
+  "counts": {
+    "units": 9,
+    "claims": 10
+  },
+  "unitsBySource": {
+    "reddit.com": 4,
+    "anthropic.com": 1,
+    "x.com": 1,
+    "platform.claude.com": 1,
+    "openrouter.ai": 1,
+    "simonwillison.net": 1
+  },
+  "overall": 7.7142857142857135,
+  "fieldScores": [
+    {
+      "field": "capability",
+      "score": 8.571428571428571,
+      "pro": 6,
+      "con": 1,
+      "confidence": 0.6321205588285577
+    },
+    {
+      "field": "speed",
+      "score": 10,
+      "pro": 1,
+      "con": 0,
+      "confidence": 0.10746279257657018
+    },
+    {
+      "field": "cost",
+      "score": 10,
+      "pro": 2,
+      "con": 0,
+      "confidence": 0.28346868942621073
+    },
+    {
+      "field": "reliability",
+      "score": 5,
+      "pro": 0,
+      "con": 0,
+      "confidence": 0
+    },
+    {
+      "field": "context",
+      "score": 5,
+      "pro": 1,
+      "con": 1,
+      "confidence": 0.28346868942621073
+    }
+  ],
+  "summary": {
+    "synthesized": true,
+    "narrative": "Claude Opus 4.8 demonstrates strong overall sentiment, primarily driven by its high capability for complex and autonomous tasks, alongside favorable pricing. While speed and cost are rated highly, coverage for these aspects is somewhat limited. Reliability remains an unknown, and context handling presents a mixed picture with both very large API support and restrictive limits in other scenarios.",
+    "rubric": [
+      {
+        "field": "Capability",
+        "score": 8.5,
+        "rationale": "Strong evidence points to high capability for complex, autonomous tasks, though its adaptive thinking may struggle in general chat scenarios."
+      },
+      {
+        "field": "Speed",
+        "score": 9,
+        "rationale": "While reported as fast, the limited coverage means this aspect is not widely discussed or confirmed across sources."
+      },
+      {
+        "field": "Cost",
+        "score": 9.5,
+        "rationale": "The pricing is favorably noted as being consistent with the previous version, indicating good value for its capabilities."
+      },
+      {
+        "field": "Reliability",
+        "score": 5,
+        "rationale": "There is no available data or discussion regarding the reliability of Claude Opus 4.8."
+      },
+      {
+        "field": "Context handling",
+        "score": 5,
+        "rationale": "While a 1M token context window is available via API, the 200K limit in other contexts is considered restrictive, leading to mixed sentiment."
+      }
+    ]
+  }
+}

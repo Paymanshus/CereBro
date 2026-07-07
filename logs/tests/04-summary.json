@@ -1,0 +1,31 @@
+{
+  "synthesized": true,
+  "narrative": "Claude Opus 4.8 demonstrates strong overall sentiment, primarily driven by its high capability for complex and autonomous tasks, alongside favorable pricing. While speed and cost are rated highly, coverage for these aspects is somewhat limited. Reliability remains an unknown, and context handling presents a mixed picture with both very large API support and restrictive limits in other scenarios.",
+  "rubric": [
+    {
+      "field": "Capability",
+      "score": 8.5,
+      "rationale": "Strong evidence points to high capability for complex, autonomous tasks, though its adaptive thinking may struggle in general chat scenarios."
+    },
+    {
+      "field": "Speed",
+      "score": 9,
+      "rationale": "While reported as fast, the limited coverage means this aspect is not widely discussed or confirmed across sources."
+    },
+    {
+      "field": "Cost",
+      "score": 9.5,
+      "rationale": "The pricing is favorably noted as being consistent with the previous version, indicating good value for its capabilities."
+    },
+    {
+      "field": "Reliability",
+      "score": 5,
+      "rationale": "There is no available data or discussion regarding the reliability of Claude Opus 4.8."
+    },
+    {
+      "field": "Context handling",
+      "score": 5,
+      "rationale": "While a 1M token context window is available via API, the 200K limit in other contexts is considered restrictive, leading to mixed sentiment."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "overall": 7.7142857142857135,
+  "overallConfidence": 0.26130414605150987,
+  "fieldScores": [
+    {
+      "field": "capability",
+      "label": "Capability",
+      "score": 8.571428571428571,
+      "net": 5,
+      "proWeight": 6,
+      "conWeight": 1,
+      "sourceCount": 6,
+      "confidence": 0.6321205588285577,
+      "canonical": true
+    },
+    {
+      "field": "speed",
+      "label": "Speed",
+      "score": 10,
+      "net": 1,
+      "proWeight": 1,
+      "conWeight": 0,
+      "sourceCount": 1,
+      "confidence": 0.10746279257657018,
+      "canonical": true
+    },
+    {
+      "field": "cost",
+      "label": "Cost",
+      "score": 10,
+      "net": 2,
+      "proWeight": 2,
+      "conWeight": 0,
+      "sourceCount": 2,
+      "confidence": 0.28346868942621073,
+      "canonical": true
+    },
+    {
+      "field": "reliability",
+      "label": "Reliability",
+      "score": 5,
+      "net": 0,
+      "proWeight": 0,
+      "conWeight": 0,
+      "sourceCount": 0,
+      "confidence": 0,
+      "canonical": true
+    },
+    {
+      "field": "context",
+      "label": "Context handling",
+      "score": 5,
+      "net": 0,
+      "proWeight": 1,
+      "conWeight": 1,
+      "sourceCount": 2,
+      "confidence": 0.28346868942621073,
+      "canonical": true
+    }
+  ]
+}

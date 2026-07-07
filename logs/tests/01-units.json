@@ -1,0 +1,59 @@
+{
+  "target": "Claude Opus 4.8",
+  "count": 9,
+  "bySource": {
+    "reddit.com": 4,
+    "anthropic.com": 1,
+    "x.com": 1,
+    "platform.claude.com": 1,
+    "openrouter.ai": 1,
+    "simonwillison.net": 1
+  },
+  "units": [
+    {
+      "snippet": "# Claude Opus 4.8 is OUT!!! Skip to main contentClaude Opus 4.8 is OUT!!! Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to claude. * Image 3: r/claude - Claude Opus 4.8 is OUT!!! Image 8: Clickable image which will reveal the video player: Drop Claude Code into your IDE and stop context-switching. Drop Claude Code into your IDE and stop context-switching. And the Usage Limit is Reset!!!! Code it does is Good, but the context limits it has - 200K is bad. Also, Claude Design now shares the limit in Claude Chat/Code too. claude --model cla",
+      "sourceUrl": "https://www.reddit.com/r/claude/comments/1tq9uva/claude_opus_48_is_out",
+      "sourceName": "reddit.com"
+    },
+    {
+      "snippet": "# Introducing Claude Opus 4.8 | Anthropic : r/Anthropic. Image 1 Go to Anthropic. Image 2: Profile Badge for the Achievement Top 1% PosterTop 1% Poster. # Introducing Claude Opus 4.8 | Anthropic. Image 3: r/Anthropic - Introducing Claude Opus 4.8 | AnthropicImage 4: r/Anthropic - Introducing Claude Opus 4.8 | Anthropic. gemini-3.1-pro gemini 80% (3.2/4.0) ±1.000 0.3 High $0.0292 23.48s 109.58 8.18 100.0%. gemini-3.1-flash-lite gemini 75% (3.0/4.0) ±0.000 0.3 Medium $0.00114 6.24s 2.63K 28.85 100.0%. gpt-5.4 openai 75% (3.0/4.0) ±0.000 N/A High $0.0128 8.45s 234.24 21.31 100.0%. claude-opus-4.6",
+      "sourceUrl": "https://www.reddit.com/r/Anthropic/comments/1tq9g68/introducing_claude_opus_48_anthropic",
+      "sourceName": "reddit.com"
+    },
+    {
+      "snippet": "1 month ago - But for general Claude chats it's awful. The adaptive thinking just does not work. edit: never mind! 4.8 lets you set the effort level now ... Yup after Opus 4.7 screwed up a simple inversion of control abstraction for the 5th time I was like fuck this and set the override in my settings to",
+      "sourceUrl": "https://www.reddit.com/r/ClaudeAI/comments/1tq5js7/we_might_be_getting_opus_48_today",
+      "sourceName": "reddit.com"
+    },
+    {
+      "snippet": "1 month ago - So I fed it all to opus and was like \"find the flaws\" and it exposed something that I hadn't even considered. It really blew my mind I as had tried to use Gemini Pro and GPT 5.5 and they didn't catch it either. ... AI has hot a wall. Theres been no reduction in time between the release of 4.7 and 4.8. ... It's over. Claude Fable 5 one-shots horror game live",
+      "sourceUrl": "https://www.reddit.com/r/singularity/comments/1tq9ahr/introducing_claude_opus_48",
+      "sourceName": "reddit.com"
+    },
+    {
+      "snippet": "[Skip to main content](https://www.anthropic.com/news/claude-opus-4-8#main-content)[Skip to footer](https://www.anthropic.com/news/claude-opus-4-8#footer). ![Image 1: Introducing Claude Opus 4.8](https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F0eaa0ed2dce9810169112e1c77de2585fcf1f5c2-2880x1620.jpg&w=3840&q=75). More details and a much wider range of capability evaluations are provided in the [Claude Opus 4.8 System Card](https://www.anthropic.com/claude-opus-4-8-system-card). This is borne out in [our evaluations](https://www.anthro",
+      "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8",
+      "sourceName": "anthropic.com"
+    },
+    {
+      "snippet": "## Post. Introducing Claude Opus 4.8: it builds on Opus 4.7 with sharper judgment, more honesty about its own progress, and the ability to work independently for longer than its predecessors. Available today at the same price. Benchmark table showing how Claude Opus 4.8 compares to its predecessor and to other models on tests of coding, agentic skills, reasoning, and practical knowledge work tasks. 4:57 PM · May 28, 202615.3MViews. Don't miss what's happening. People on X are the first to know.",
+      "sourceUrl": "https://x.com/claudeai/status/2060042702150930686",
+      "sourceName": "x.com"
+    },
+    {
+      "snippet": "# What's new in Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable Opus-tier model. This page summarizes everything new at launch, including fast mode (research preview on the Claude API) and a lower 1,024-token minimum cacheable prompt length. | Claude Opus 4.8 | claude-opus-4-8 | Anthropic's most capable Opus-tier model for complex reasoning, long-horizon agentic coding, and high-autonomy work |. Claude Opus 4.8 supports the 1M token context window by default on the Claude API, Amazon Bedrock, and Vertex AI (200k on Microsoft Foundry), 128k max output tokens, adaptive thinking, and",
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+      "sourceName": "platform.claude.com"
+    },
+    {
+      "snippet": "# Anthropic: Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable generally available model in the Opus family. It is suited for highly autonomous agents, long-horizon agentic work, knowledge work, and memory-driven tasks where coherence over extended sessions matters. OpenRouter routes your request to one of them based on the routing mode you pick — Balanced (price + speed), Nitro (fastest), or Exacto (one fixed provider). The chart below shows the rolling effective price over the past 30 days. Throughput is how fast the model writes (tokens per second — higher is better). TTFT is tim",
+      "sourceUrl": "https://openrouter.ai/anthropic/claude-opus-4.8",
+      "sourceName": "openrouter.ai"
+    },
+    {
+      "snippet": "![Image 1: Flat-style cartoon illustration of a white duck with an orange beak and legs riding a black bicycle, its feet on the pedals, against a blue sky and green grass background.](https://static.simonwillison.net/static/2026/claude-opus-4.8-low.png). ![Image 2: Flat-style illustration of a white egret or heron with an orange beak and legs riding a black bicycle, against a blue sky and green grass background.](https://static.simonwillison.net/static/2026/claude-opus-4.8-medium.png). ![Image 3: Cartoon illustration of a white duck with an orange beak riding a black bicycle, against a light b",
+      "sourceUrl": "https://simonwillison.net/2026/May/28/claude-opus-4-8",
+      "sourceName": "simonwillison.net"
+    }
+  ]
+}

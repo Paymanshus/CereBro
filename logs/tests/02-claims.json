@@ -1,0 +1,155 @@
+{
+  "count": 10,
+  "claims": [
+    {
+      "id": "0-0",
+      "field": "capability",
+      "polarity": "pro",
+      "canonicalText": "Capable of highly autonomous and long-horizon agentic work",
+      "sourceCount": 3,
+      "sourceRefs": [
+        {
+          "url": "https://x.com/claudeai/status/2060042702150930686",
+          "snippet": "## Post. Introducing Claude Opus 4.8: it builds on Opus 4.7 with sharper judgment, more honesty about its own progress, and the ability to work independently for longer than its predecessors. Available today at the same price. Benchmark table showing how Claude Opus 4.8 compares to its predecessor and to other models on tests of coding, agentic skills, reasoning, and practical knowledge work tasks. 4:57 PM · May 28, 202615.3MViews. Don't miss what's happening. People on X are the first to know.",
+          "sourceName": "x.com"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+          "snippet": "# What's new in Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable Opus-tier model. This page summarizes everything new at launch, including fast mode (research preview on the Claude API) and a lower 1,024-token minimum cacheable prompt length. | Claude Opus 4.8 | claude-opus-4-8 | Anthropic's most capable Opus-tier model for complex reasoning, long-horizon agentic coding, and high-autonomy work |. Claude Opus 4.8 supports the 1M token context window by default on the Claude API, Amazon Bedrock, and Vertex AI (200k on Microsoft Foundry), 128k max output tokens, adaptive thinking, and",
+          "sourceName": "platform.claude.com"
+        },
+        {
+          "url": "https://openrouter.ai/anthropic/claude-opus-4.8",
+          "snippet": "# Anthropic: Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable generally available model in the Opus family. It is suited for highly autonomous agents, long-horizon agentic work, knowledge work, and memory-driven tasks where coherence over extended sessions matters. OpenRouter routes your request to one of them based on the routing mode you pick — Balanced (price + speed), Nitro (fastest), or Exacto (one fixed provider). The chart below shows the rolling effective price over the past 30 days. Throughput is how fast the model writes (tokens per second — higher is better). TTFT is tim",
+          "sourceName": "openrouter.ai"
+        }
+      ]
+    },
+    {
+      "id": "0-1",
+      "field": "capability",
+      "polarity": "pro",
+      "canonicalText": "Excellent at complex reasoning and identifying flaws",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://www.reddit.com/r/singularity/comments/1tq9ahr/introducing_claude_opus_48",
+          "snippet": "1 month ago - So I fed it all to opus and was like \"find the flaws\" and it exposed something that I hadn't even considered. It really blew my mind I as had tried to use Gemini Pro and GPT 5.5 and they didn't catch it either. ... AI has hot a wall. Theres been no reduction in time between the release of 4.7 and 4.8. ... It's over. Claude Fable 5 one-shots horror game live",
+          "sourceName": "reddit.com"
+        }
+      ]
+    },
+    {
+      "id": "0-2",
+      "field": "capability",
+      "polarity": "pro",
+      "canonicalText": "Allows users to adjust the effort level",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1tq5js7/we_might_be_getting_opus_48_today",
+          "snippet": "1 month ago - But for general Claude chats it's awful. The adaptive thinking just does not work. edit: never mind! 4.8 lets you set the effort level now ... Yup after Opus 4.7 screwed up a simple inversion of control abstraction for the 5th time I was like fuck this and set the override in my settings to",
+          "sourceName": "reddit.com"
+        }
+      ]
+    },
+    {
+      "id": "0-3",
+      "field": "capability",
+      "polarity": "con",
+      "canonicalText": "Adaptive thinking does not perform well in general chats",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1tq5js7/we_might_be_getting_opus_48_today",
+          "snippet": "1 month ago - But for general Claude chats it's awful. The adaptive thinking just does not work. edit: never mind! 4.8 lets you set the effort level now ... Yup after Opus 4.7 screwed up a simple inversion of control abstraction for the 5th time I was like fuck this and set the override in my settings to",
+          "sourceName": "reddit.com"
+        }
+      ]
+    },
+    {
+      "id": "0-4",
+      "field": "capability",
+      "polarity": "pro",
+      "canonicalText": "Generates high-quality code",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://www.reddit.com/r/claude/comments/1tq9uva/claude_opus_48_is_out",
+          "snippet": "# Claude Opus 4.8 is OUT!!! Skip to main contentClaude Opus 4.8 is OUT!!! Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to claude. * Image 3: r/claude - Claude Opus 4.8 is OUT!!! Image 8: Clickable image which will reveal the video player: Drop Claude Code into your IDE and stop context-switching. Drop Claude Code into your IDE and stop context-switching. And the Usage Limit is Reset!!!! Code it does is Good, but the context limits it has - 200K is bad. Also, Claude Design now shares the limit in Claude Chat/Code too. claude --model cla",
+          "sourceName": "reddit.com"
+        }
+      ]
+    },
+    {
+      "id": "0-5",
+      "field": "context",
+      "polarity": "pro",
+      "canonicalText": "Supports a 1M token context window on APIs",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+          "snippet": "# What's new in Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable Opus-tier model. This page summarizes everything new at launch, including fast mode (research preview on the Claude API) and a lower 1,024-token minimum cacheable prompt length. | Claude Opus 4.8 | claude-opus-4-8 | Anthropic's most capable Opus-tier model for complex reasoning, long-horizon agentic coding, and high-autonomy work |. Claude Opus 4.8 supports the 1M token context window by default on the Claude API, Amazon Bedrock, and Vertex AI (200k on Microsoft Foundry), 128k max output tokens, adaptive thinking, and",
+          "sourceName": "platform.claude.com"
+        }
+      ]
+    },
+    {
+      "id": "0-6",
+      "field": "context",
+      "polarity": "con",
+      "canonicalText": "The 200K context limit is too restrictive",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://www.reddit.com/r/claude/comments/1tq9uva/claude_opus_48_is_out",
+          "snippet": "# Claude Opus 4.8 is OUT!!! Skip to main contentClaude Opus 4.8 is OUT!!! Open menu Open navigationGo to Reddit Home. Sign UpSign up for RedditLog InLog in to Reddit. Image 1 Go to claude. * Image 3: r/claude - Claude Opus 4.8 is OUT!!! Image 8: Clickable image which will reveal the video player: Drop Claude Code into your IDE and stop context-switching. Drop Claude Code into your IDE and stop context-switching. And the Usage Limit is Reset!!!! Code it does is Good, but the context limits it has - 200K is bad. Also, Claude Design now shares the limit in Claude Chat/Code too. claude --model cla",
+          "sourceName": "reddit.com"
+        }
+      ]
+    },
+    {
+      "id": "0-7",
+      "field": "cost",
+      "polarity": "pro",
+      "canonicalText": "Priced the same as the previous version",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://x.com/claudeai/status/2060042702150930686",
+          "snippet": "## Post. Introducing Claude Opus 4.8: it builds on Opus 4.7 with sharper judgment, more honesty about its own progress, and the ability to work independently for longer than its predecessors. Available today at the same price. Benchmark table showing how Claude Opus 4.8 compares to its predecessor and to other models on tests of coding, agentic skills, reasoning, and practical knowledge work tasks. 4:57 PM · May 28, 202615.3MViews. Don't miss what's happening. People on X are the first to know.",
+          "sourceName": "x.com"
+        }
+      ]
+    },
+    {
+      "id": "0-8",
+      "field": "cost",
+      "polarity": "pro",
+      "canonicalText": "Features a lower minimum cacheable prompt length of 1,024 tokens",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+          "snippet": "# What's new in Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable Opus-tier model. This page summarizes everything new at launch, including fast mode (research preview on the Claude API) and a lower 1,024-token minimum cacheable prompt length. | Claude Opus 4.8 | claude-opus-4-8 | Anthropic's most capable Opus-tier model for complex reasoning, long-horizon agentic coding, and high-autonomy work |. Claude Opus 4.8 supports the 1M token context window by default on the Claude API, Amazon Bedrock, and Vertex AI (200k on Microsoft Foundry), 128k max output tokens, adaptive thinking, and",
+          "sourceName": "platform.claude.com"
+        }
+      ]
+    },
+    {
+      "id": "0-9",
+      "field": "speed",
+      "polarity": "pro",
+      "canonicalText": "Includes a fast mode option",
+      "sourceCount": 1,
+      "sourceRefs": [
+        {
+          "url": "https://platform.claude.com/docs/en/about-claude/models/whats-new-claude-4-8",
+          "snippet": "# What's new in Claude Opus 4.8. Claude Opus 4.8 is Anthropic's most capable Opus-tier model. This page summarizes everything new at launch, including fast mode (research preview on the Claude API) and a lower 1,024-token minimum cacheable prompt length. | Claude Opus 4.8 | claude-opus-4-8 | Anthropic's most capable Opus-tier model for complex reasoning, long-horizon agentic coding, and high-autonomy work |. Claude Opus 4.8 supports the 1M token context window by default on the Claude API, Amazon Bedrock, and Vertex AI (200k on Microsoft Foundry), 128k max output tokens, adaptive thinking, and",
+          "sourceName": "platform.claude.com"
+        }
+      ]
+    }
+  ]
+}

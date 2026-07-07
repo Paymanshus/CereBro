@@ -1,0 +1,13 @@
+
+> cerebro@0.1.0 test:live
+> vitest run --config vitest.live.config.ts
+
+
+ RUN  v4.1.9 /Users/paymanshu.sharma/_stuff/cerebro
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  16:39:46
+   Duration  128.17s (transform 64ms, setup 0ms, import 128ms, tests 127.92s, environment 0ms)
+
